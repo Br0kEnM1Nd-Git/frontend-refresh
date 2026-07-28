@@ -3,7 +3,93 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>My Brand Shop</title>
   </head>
-  <body></body>
+  <body>
+    <header><h1>My Brand</h1></header>
+    <main>
+      <section>
+        <form>
+          <h2>Реєстрація покупця</h2>
+
+          <label for="username">Your name</label>
+          <input type="text" id="username" name="username" required />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="password">Password</label>
+          <input
+            type="password"
+            name="password"
+            id="password"
+            minlength="8"
+            required
+          />
+
+          <label for="birthdate">Birth date</label>
+          <input type="date" name="birthdate" id="birthdate" />
+
+          <label for="tel">Telephone number</label>
+          <input type="tel" name="tel" id="tel" />
+
+          <fieldset>
+            <legend>Delivery type</legend>
+
+            <label
+              >Courier<input
+                type="radio"
+                name="del-type"
+                id="del-courier"
+                value="courier"
+                required
+            /></label>
+            <label
+              >Self-pickup<input
+                type="radio"
+                name="del-type"
+                id="del-self"
+                value="self-pickup"
+                required
+            /></label>
+            <label
+              >Parcel locker<input
+                type="radio"
+                name="del-type"
+                id="del-parcel"
+                value="parcel-locker"
+                required
+            /></label>
+          </fieldset>
+
+          <label for="wishlist">Wishlist</label>
+          <select name="wishlist" id="wishlist" multiple size="1">
+            <option value="" disabled hidden selected>
+              Choose your wishes
+            </option>
+            <option value="Pan">Pan</option>
+            <option value="Casket">Casket</option>
+            <option value="Axe">Axe</option>
+            <option value="Spoon">Spoon</option>
+            <option value="Table">Table</option>
+            <option value="Chair">Chair</option>
+          </select>
+
+          <label for="comment">Let us know something else</label>
+          <textarea
+            rows="4"
+            cols="50"
+            maxlength="500"
+            id="comment"
+            name="comment"
+            placeholder="Leave us a comment"
+          ></textarea>
+
+          <button type="reset">Reset</button>
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+    <footer></footer>
+  </body>
 </html>
