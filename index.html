@@ -3,7 +3,38 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>My Brand - Shop</title>
+    <meta name="description" content="A shop with various everyday goods." />
+    <link rel="canonical" href="https://mybrandshop.com" />
   </head>
-  <body></body>
+  <body>
+    <picture>
+      <source
+        media="(max-width:480px)"
+        srcset="product-mobile.jpg 1x, product-mobile@2x.jpg 2x"
+      />
+      <source
+        media="(min-width:481px) and (max-width: 1024px)"
+        srcset="product-tablet.jpg 1x, product-tablet@2x.jpg 2x"
+      />
+      <source
+        media="(min-width: 1025px)"
+        srcset="product-desktop.jpg 1x, product-desktop@2x.jpg 2x"
+      />
+      <img src="product-desktop.jpg" alt="Axe for rainforests" />
+    </picture>
+
+    <video
+      controls
+      autoplay
+      muted
+      width="800"
+      height="600"
+      poster="outlet-photo.jpg"
+    >
+      <source src="outlet.webm" type="video/webm" />
+      <source src="outlet.mp4" type="video/mp4" />
+      Video is not supported with your browser.
+    </video>
+  </body>
 </html>
