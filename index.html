@@ -3,7 +3,170 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>My brand</title>
   </head>
-  <body></body>
+  <body>
+    <header>
+      <h1>My brand</h1>
+
+      <nav>
+        <ul>
+          <li><a href="/">Homepage</a></li>
+          <li><a href="/shop">Shop</a></li>
+          <li><a href="#contact-us-form">Contact us</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h2>Our products</h2>
+
+        <p>
+          Here you can see all of our
+          <strong>great and lowcost</strong> products!<br />
+          We currently have <mark>20% discount</mark> on all this stuff.<br />
+          <small>Only when you buy more then 3 at once</small>
+        </p>
+
+        <p>
+          As we say in our company:
+          <em
+            >"Every day buy yourself something small that leads you to
+            bigger".</em
+          >
+        </p>
+
+        <iframe
+          src="https://youtube.com/embed/about-our-products/"
+          title="A little presentation of our products"
+          width="800"
+          height="680"
+          loading="lazy"
+          allowfullscreen
+          >Not supported</iframe
+        >
+
+        <ul>
+          <li>
+            <figure>
+              <img src="" alt="Axe" />
+              <figcaption>Axe</figcaption>
+            </figure>
+
+            <h3>Axe</h3>
+
+            <a href="axe.pdf" download>Details</a>
+
+            <a
+              href="https://amazon.com/our-production/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Production</a
+            >
+
+            <button type="button">Add</button>
+          </li>
+          <li>
+            <figure>
+              <img src="" alt="Raincoat" />
+              <figcaption>Raincoat</figcaption>
+            </figure>
+
+            <h3>Raincoat</h3>
+
+            <a href="raincoat.pdf" download>Details</a>
+
+            <a
+              href="https://amazon.com/our-production/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Production</a
+            >
+
+            <button type="button">Add</button>
+          </li>
+          <li>
+            <figure>
+              <img src="" alt="Chair" />
+              <figcaption>Chair</figcaption>
+            </figure>
+
+            <h3>Chair</h3>
+
+            <a href="chair.pdf" download>Details</a>
+
+            <a
+              href="https://amazon.com/our-production/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Production</a
+            >
+
+            <button type="button" disabled title="Not in stock">Add</button>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>How to get your package</h2>
+
+        <ol>
+          <li>Add your product to cart</li>
+          <li>Press submit under products list</li>
+          <li>Wait for SMS from your postal service</li>
+        </ol>
+
+        <details>
+          <summary>About delivery</summary>
+          <p>
+            We get your order, pack your stuff and send to postal service you
+            chose<br />
+            Everything else is on the postal
+          </p>
+        </details>
+      </section>
+
+      <section>
+        <form id="contact-us-form" name="contact-us-form">
+          <h2>Let us know</h2>
+
+          <label for="name">Your name</label>
+          <input
+            type="text"
+            name="name"
+            id="name"
+            placeholder="Write your name"
+            required
+          />
+
+          <label for="contact-message">Your message</label>
+          <textarea
+            cols="50"
+            rows="3"
+            maxlength="150"
+            placeholder="Write us what do you think"
+            name="contact-message"
+            id="contact-message"
+            required
+          ></textarea>
+
+          <button type="submit">Submit</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <ul>
+        <li><a href="mailto:mybrand_help@gmail.com">Tech Service Mail</a></li>
+        <li><a href="tel:888000555333">Tech Service Telephone</a></li>
+        <li>
+          <a href="/help"
+            >Write direct to one of our
+            <abbr title="Personal Assistant">PA</abbr></a
+          >
+        </li>
+      </ul>
+    </footer>
+  </body>
 </html>
