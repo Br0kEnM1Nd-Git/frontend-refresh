@@ -1,9 +1,107 @@
 <!doctype html>
-<html lang="en">
+<html lang="uk">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
   </head>
-  <body></body>
+  <body>
+    <a href="#main-content" class="skip-link">Перейти до контенту</a>
+
+    <span tabindex="-1" aria-live="polite">Товар додано в кошик</span>
+
+    <header>
+      <h1>My Brand</h1>
+      <span aria-hidden="true">★</span>
+
+      <nav>
+        <ul>
+          <li><a href="/">Головна</a></li>
+          <li><a href="">Каталог</a></li>
+          <li><a href="">Кошик</a></li>
+          <li><a href="">Контакти</a></li>
+        </ul>
+      </nav>
+
+      <form>
+        <label for="search-item">Пошук товару</label>
+        <input
+          type="text"
+          name="search-item"
+          id="search-item"
+          aria-describedby="search-hint"
+        />
+        <span id="search-hint">Введіть назву товару, наприклад: навушники</span>
+        <button type="submit">Пошук</button>
+      </form>
+    </header>
+
+    <main id="main-content">
+      <section>
+        <h2>Ваш кошик</h2>
+
+        <table>
+          <thead>
+            <th>Товар</th>
+            <th>Кількість</th>
+            <th>Ціна</th>
+          </thead>
+
+          <tr>
+            <td>Навушники AirSound X1</td>
+            <td>1</td>
+            <td>1200 грн</td>
+          </tr>
+
+          <tr>
+            <td>Чохол для телефону</td>
+            <td>2</td>
+            <td>300 грн</td>
+          </tr>
+
+          <tr>
+            <td>Кабель USB-C</td>
+            <td>1</td>
+            <td>150 грн</td>
+          </tr>
+        </table>
+
+        <button type="button" aria-label="Видалити товар з кошика">✕</button>
+
+        <details>
+          <summary>Деталі доставки</summary>
+          <p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Doloremque
+            quis, enim repudiandae corrupti dolorum reprehenderit, saepe nam
+            nulla eos dolor tempora dignissimos laboriosam debitis commodi
+            facilis veniam cum aliquid ipsum praesentium, est placeat autem
+            sint. Quis, vitae! Doloremque praesentium explicabo soluta quas
+            officia non aliquid, mollitia, laboriosam nesciunt quos eveniet!
+          </p>
+        </details>
+
+        <div>
+          <button
+            type="button"
+            aria-expanded="false"
+            aria-controls="return-details"
+          >
+            Умови повернення товару
+          </button>
+          <p id="return-details">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis
+            minus ab mollitia saepe culpa ipsum excepturi iure non fugit sit
+            eligendi, pariatur aliquam doloremque odit! Repellat, impedit labore
+            officia officiis tempora reiciendis eligendi ex odio, nulla
+            recusandae iusto sequi repudiandae vel incidunt ea fugiat qui
+            tenetur ratione ipsum corporis illo.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Copyriting: MyBrand Inc.</span>
+    </footer>
+  </body>
 </html>
